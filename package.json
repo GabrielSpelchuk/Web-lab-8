@@ -1,0 +1,14 @@
+{
+  "name": "task8-jwt",
+  "version": "1.0.0",
+  "description": "Task 8 - Get a JWT token via Postman",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "token": "node generate-token.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "jsonwebtoken": "^9.0.2"
+  }
+}
